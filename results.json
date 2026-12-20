@@ -1,0 +1,53 @@
+{
+  "data": {
+    "source": "shikerkattiyar11-debug/xauusd-gold-data, hourly OHLCV",
+    "source_commit": "9bb02beaa8b9af82c59275e58ccc9a3cac2f757d",
+    "rows_after_feature_warmup": 8261,
+    "train_rows": 6608,
+    "test_rows": 1653,
+    "test_start": "2026-09-08 20:30:00",
+    "test_end": "2026-12-19 01:30:00"
+  },
+  "model": {
+    "algorithm": "StandardScaler + class-balanced Logistic Regression",
+    "features": [
+      "return_0",
+      "return_1",
+      "return_3",
+      "return_6",
+      "return_12",
+      "return_24",
+      "volatility_6",
+      "volatility_12",
+      "volatility_24",
+      "trend_6",
+      "trend_12",
+      "trend_24",
+      "candle_range",
+      "candle_body"
+    ],
+    "test_accuracy": 0.4839685420447671,
+    "test_precision": 0.45026881720430106,
+    "test_recall": 0.4300385109114249,
+    "test_roc_auc": 0.47106247227713754
+  },
+  "strategy": {
+    "cumulative_return_pct": -6.670269426614173,
+    "annualized_sharpe": -4.029820481581796,
+    "max_drawdown_pct": -6.670269426614173,
+    "long_threshold": 0.55,
+    "short_threshold": 0.45,
+    "transaction_cost_bps_per_position_unit": 5.0,
+    "position_changes": 97
+  },
+  "buy_and_hold_test_baseline": {
+    "cumulative_return_pct": -17.164416613879485,
+    "annualized_sharpe": -2.7402263606678585,
+    "max_drawdown_pct": -22.399997817737326
+  },
+  "limitations": [
+    "The source data is Yahoo Finance GC=F gold-futures data, not a spot XAU/USD feed.",
+    "The backtest is a simplified research simulation and excludes slippage, financing, and execution constraints.",
+    "Results are historical and are not investment advice or a guarantee of future performance."
+  ]
+}
