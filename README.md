@@ -27,6 +27,12 @@ These results were generated from the pinned data snapshot and are saved in [`re
 
 The classifier did not show predictive edge (test ROC-AUC below 0.5), and the strategy lost money over this test period. The baseline also lost money; the comparison is descriptive, not evidence of a profitable strategy.
 
+## Exploratory walk-forward comparison
+
+Run `python -m src.compare_models` to compare logistic regression, random forest, and histogram gradient boosting across 1-, 4-, 12-, and 24-bar prediction horizons. The five expanding time-series folds use 600 test observations and a horizon-sized gap. Candidate summaries and the selected candidate's fold-level results are saved in [`model_comparison.json`](model_comparison.json).
+
+The top candidate was a 12-bar random forest with mean ROC-AUC 0.512, fold range 0.470-0.553, and mean accuracy 0.531. This candidate was selected from the same folds used to report the score, so the estimate is exploratory and potentially optimistic. It is not an untouched holdout result and does not change the original test result or show a profitable strategy.
+
 ## Run
 
 ```powershell
@@ -38,6 +44,12 @@ The script downloads the pinned CSV to `data/xauusd_1h.csv` (ignored by Git) and
 
 ```powershell
 python -m src.backtest --data path\to\your_data.csv --output results.json
+```
+
+Run the exploratory model comparison with:
+
+```powershell
+python -m src.compare_models
 ```
 
 Run the tests with:
