@@ -1,0 +1,45 @@
+{
+  "method": "Exploratory model comparison using five expanding chronological folds, 600 test observations per fold, and a horizon-sized gap.",
+  "dataset_source_commit": "9bb02beaa8b9af82c59275e58ccc9a3cac2f757d",
+  "horizons_in_bars": [1, 4, 12, 24],
+  "candidate_models": [
+    "logreg_balanced",
+    "logreg",
+    "random_forest",
+    "hist_gradient"
+  ],
+  "comparisons": [
+    {"model": "random_forest", "horizon_bars": 12, "mean_roc_auc": 0.5116837213204165, "min_fold_roc_auc": 0.47023219003243744, "max_fold_roc_auc": 0.552949546049957, "mean_accuracy": 0.5306666666666666},
+    {"model": "hist_gradient", "horizon_bars": 12, "mean_roc_auc": 0.5059423494441558, "min_fold_roc_auc": 0.4684078823897404, "max_fold_roc_auc": 0.5261135410662418, "mean_accuracy": 0.5023333333333333},
+    {"model": "logreg", "horizon_bars": 12, "mean_roc_auc": 0.5034517060612554, "min_fold_roc_auc": 0.47391481096707166, "max_fold_roc_auc": 0.5499214143193143, "mean_accuracy": 0.47000000000000003},
+    {"model": "logreg_balanced", "horizon_bars": 12, "mean_roc_auc": 0.503231092543835, "min_fold_roc_auc": 0.47419711820768773, "max_fold_roc_auc": 0.5500217364648705, "mean_accuracy": 0.4993333333333333},
+    {"model": "hist_gradient", "horizon_bars": 24, "mean_roc_auc": 0.5019261201136697, "min_fold_roc_auc": 0.46222091656874265, "max_fold_roc_auc": 0.5527516747028942, "mean_accuracy": 0.504},
+    {"model": "random_forest", "horizon_bars": 1, "mean_roc_auc": 0.5000564922592217, "min_fold_roc_auc": 0.4816040100250627, "max_fold_roc_auc": 0.522354177849347, "mean_accuracy": 0.491},
+    {"model": "logreg_balanced", "horizon_bars": 24, "mean_roc_auc": 0.4965195332431123, "min_fold_roc_auc": 0.44632197414806113, "max_fold_roc_auc": 0.5237517259810254, "mean_accuracy": 0.5003333333333333},
+    {"model": "logreg", "horizon_bars": 24, "mean_roc_auc": 0.4963456754279617, "min_fold_roc_auc": 0.44547591069330195, "max_fold_roc_auc": 0.5245312012827936, "mean_accuracy": 0.4576666666666666},
+    {"model": "hist_gradient", "horizon_bars": 4, "mean_roc_auc": 0.48873178501562703, "min_fold_roc_auc": 0.46199138563049863, "max_fold_roc_auc": 0.5205594405594406, "mean_accuracy": 0.48233333333333334},
+    {"model": "random_forest", "horizon_bars": 4, "mean_roc_auc": 0.48644020907803354, "min_fold_roc_auc": 0.46862599206349204, "max_fold_roc_auc": 0.49913611485770976, "mean_accuracy": 0.485},
+    {"model": "logreg_balanced", "horizon_bars": 1, "mean_roc_auc": 0.4850730727631117, "min_fold_roc_auc": 0.4663248399086472, "max_fold_roc_auc": 0.5080291644301307, "mean_accuracy": 0.492},
+    {"model": "logreg", "horizon_bars": 1, "mean_roc_auc": 0.4850664971868833, "min_fold_roc_auc": 0.4663472303076441, "max_fold_roc_auc": 0.5080850778314546, "mean_accuracy": 0.475},
+    {"model": "random_forest", "horizon_bars": 24, "mean_roc_auc": 0.4849257076413284, "min_fold_roc_auc": 0.40729541582516277, "max_fold_roc_auc": 0.5974495242787926, "mean_accuracy": 0.524},
+    {"model": "hist_gradient", "horizon_bars": 1, "mean_roc_auc": 0.4786159814793492, "min_fold_roc_auc": 0.45883525144418075, "max_fold_roc_auc": 0.49949443882709804, "mean_accuracy": 0.47733333333333333},
+    {"model": "logreg_balanced", "horizon_bars": 4, "mean_roc_auc": 0.45403915764733666, "min_fold_roc_auc": 0.4291720124633431, "max_fold_roc_auc": 0.48197375541125537, "mean_accuracy": 0.4656666666666666},
+    {"model": "logreg", "horizon_bars": 4, "mean_roc_auc": 0.4540366094477527, "min_fold_roc_auc": 0.4285648826979471, "max_fold_roc_auc": 0.48218795093795097, "mean_accuracy": 0.4573333333333333}
+  ],
+  "top_candidate": {
+    "model": "random_forest",
+    "horizon_bars": 12,
+    "mean_roc_auc": 0.5116837213204165,
+    "min_fold_roc_auc": 0.47023219003243744,
+    "max_fold_roc_auc": 0.552949546049957,
+    "mean_accuracy": 0.5306666666666666,
+    "folds": [
+      {"fold": 1, "train_rows": 5238, "test_rows": 600, "roc_auc": 0.5050382054604763, "accuracy": 0.5416666666666666},
+      {"fold": 2, "train_rows": 5838, "test_rows": 600, "roc_auc": 0.552949546049957, "accuracy": 0.48333333333333334},
+      {"fold": 3, "train_rows": 6438, "test_rows": 600, "roc_auc": 0.5010787609011628, "accuracy": 0.5416666666666666},
+      {"fold": 4, "train_rows": 7038, "test_rows": 600, "roc_auc": 0.47023219003243744, "accuracy": 0.515},
+      {"fold": 5, "train_rows": 7638, "test_rows": 600, "roc_auc": 0.5291199041580488, "accuracy": 0.5716666666666667}
+    ]
+  },
+  "caveat": "The top candidate was selected from these same folds, so its score is exploratory and may be optimistic. It is not an untouched holdout result and does not establish a profitable strategy."
+}
